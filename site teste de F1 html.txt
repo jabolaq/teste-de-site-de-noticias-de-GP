@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Sitezinho da Fórmula 1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #000; /* fundo preto */
+      color: #fff; /* texto branco */
+    }
+    nav {
+      background-color: #111; /* menu preto escuro */
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #FF0000; /* vermelho F1 */
+    }
+    h1 {
+      color: #FF0000; /* vermelho F1 */
+      text-align: center;
+      padding: 20px;
+    }
+    h2 {
+      background-color: #111; /* fundo preto F1 */
+      color: #fff;
+      padding: 15px;
+      margin: 0;
+      border-left: 5px solid #FF0000; /* destaque vermelho F1 */
+    }
+    .box {
+      background: #111; /* fundo preto F1 */
+      margin: 20px auto;
+      width: 80%;
+      box-shadow: 0px 4px 10px rgba(255,0,0,0.5); /* sombra vermelho F1 */
+      max-width: 800px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .box img {
+      width: 100%;
+      display: block;
+    }
+    /* Seção Le Mans / 24H */
+    #noticias {
+      background-color: #002147; /* azul escuro Le Mans */
+    }
+    #noticias h2 {
+      background-color: #002147; /* azul escuro Le Mans */
+      color: #FF0000; /* vermelho Le Mans */
+      border-left: 5px solid #fff; /* detalhe branco */
+    }
+    #noticias p {
+      color: #fff; /* texto branco */
+    }
+    footer {
+      background-color: #111;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 100px;
+    }
+  </style>
+</head>
+<body>
+  <section id="menu">
+    <h1> 🏎 FÓRMULA 1 & CORRIDAS DE 24H 🏎</h1>
+  
+  
+
+<nav>
+  <ul class="menu" style="list-style:none; padding:0; margin:0; display:flex; justify-content:center; gap:20px;">
+    <li><a href="#posicoes">Posições</a></li>
+    <li><a href="#pistaAnterior">Pista Anterior</a></li>
+    <li><a href="#proximaPista">Próxima Pista</a></li>
+    <li><a href="#polePosition">Pole Position</a></li>
+    <li><a href="#noticias">Notícias Rápidas</a></li>
+    <li><a href="#rodape">Portais e Links</a></li>
+  </ul>
+</nav>
+    
+    
+    
+  </section>
+
+  <div id="posicoes" class="box">
+    <img src=>
+    <h2>Posições</h2>
+    <img src=https://s2-ge.glbimg.com/CnVYCYGiCa0y58YUigMiSDFU5n0=/0x0:4096x2198/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Y/m/rN1I4BR8OnBaiQou3gUQ/gkt7o-wxeaaosge.jpg>
+    <p>Aqui você pode ver a classificação atual dos pilotos da Fórmula 1.</p>
+    <h2>Classificação Atual dos Pilotos – Temporada 2025</h2>
+    <h2>
+      <li>Oscar Piastri – McLaren – 324 pontos</li>
+      <li>Lando Norris – McLaren – 299 pontos</li>
+      <li>Max Verstappen – Red Bull – 287 pontos</li>
+      <li>Lewis Hamilton – Mercedes – 270 pontos</li>
+      <li>Charles Leclerc – Ferrari – 255 pontos</li>
+    </h2>
+  </div>
+
+  <div id="pistaAnterior" class="box">
+ 
+    <div id="posicoes" class="box">
+  <!-- conteúdo da seção -->
+  <button onclick="window.scrollTo({top:0, behavior:'smooth'});" 
+          style="margin-top:10px; background-color:#FF0000; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;">
+    ↑ Voltar ao Topo
+  </button>
+</div>
+    
+    <h2>Pista Anterior</h2>
+       <img src=https://www.tomadadetempo.com.br/wp-content/uploads/2021/06/Baku-Circuit.jpg>
+    <p>Informações sobre a pista anterior da temporada.</p>
+    <h2>Pistas Anteriores – Temporada 2025</h2>
+    <h2>
+      <li>Melbourne, Austrália – Vitória de Lando Norris (McLaren). Corrida marcada por disputas intensas e estratégias ousadas.</li>
+      <li>Xangai, China – Vitória de Oscar Piastri (McLaren). Pista técnica com muitas curvas desafiadoras.</li>
+      <li>Suzuka, Japão – Vitória de Max Verstappen (Red Bull). Circuito rápido e exigente, exigindo muita habilidade dos pilotos.</li>
+      <li>Sakhir, Bahrein – Vitória de Oscar Piastri (McLaren). Corrida dominada pelo piloto da ponta à chegada.</li>
+    </h2>
+  </div>
+  <div id="posicoes" class="box">
+  <!-- conteúdo da seção -->
+  <button onclick="window.scrollTo({top:0, behavior:'smooth'});" 
+          style="margin-top:10px; background-color:#FF0000; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;">
+    ↑ Voltar ao Topo
+  </button>
+</div>
+
+  <div id="proximaPista" class="box">
+   
+    <h2>Próxima Pista</h2>
+     <img src=https://www.autoracing.com.br/wp-content/uploads/2019/09/pista-cingapura-2019.jpg>
+    <p>Detalhes sobre a próxima corrida da Fórmula 1.</p>
+    <h2>Próxima Corrida – Grande Prêmio de Singapura 2025</h2>
+    <h2>A próxima etapa da temporada de Fórmula 1 será o Grande Prêmio de Singapura, que acontecerá de 3 a 5 de outubro de 2025 no famoso Circuito de Cingapura. Esta corrida noturna é conhecida por suas desafiadoras curvas e alta umidade, exigindo dos pilotos grande resistência física e mental.</h2>
+    <h2>    
+      <li>Max Verstappen, da Red Bull Racing, busca ampliar sua liderança no campeonato após vencer o GP do Azerbaijão.</li>
+      <li>Oscar Piastri e Lando Norris, da McLaren, continuam na disputa pelo título de pilotos, com Piastri liderando a classificação atual.</li>
+      <li>Charles Leclerc e Lewis Hamilton também são fortes concorrentes e podem surpreender nas ruas iluminadas de Cingapura.</li>
+    </h2>  
+  </div>
+  <div id="posicoes" class="box">
+  <!-- conteúdo da seção -->
+  <button onclick="window.scrollTo({top:0, behavior:'smooth'});" 
+          style="margin-top:10px; background-color:#FF0000; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;">
+    ↑ Voltar ao Topo
+  </button>
+</div>
+
+  <div id="polePosition" class="box">
+   
+    <h2>Pole Position</h2>
+     <img src=https://s2-ge.glbimg.com/wrKvJog_X9KJ1qgGScI2wJ0Y-SY=/0x0:1024x576/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2022/u/F/uLVFIcTUWvoPiaQXFOFg/fozfwojxmaesguu.jpg>
+    <p>Quem largará na frente na próxima corrida.</p>    
+    <h2>Pole Position – Próxima Corrida</h2>
+    <h2>Na próxima etapa da temporada de Fórmula 1, a Pole Position foi conquistada por Max Verstappen (Red Bull Racing).</h2>
+    <h2>Largando na frente, Verstappen terá a vantagem estratégica para controlar a corrida desde o início. A posição de largada é crucial, especialmente em circuitos técnicos e estreitos como Singapura, onde ultrapassagens podem ser mais difíceis.</h2>
+    <h2>Os principais rivais, como Oscar Piastri (McLaren) e Charles Leclerc (Ferrari), largarão logo atrás, prometendo uma disputa intensa pela liderança nas primeiras voltas.</h2>
+  </div>
+
+  <div id="noticias" class="box">
+    
+    <div id="posicoes" class="box">
+  <!-- conteúdo da seção -->
+  <button onclick="window.scrollTo({top:0, behavior:'smooth'});" 
+          style="margin-top:10px; background-color:#FF0000; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;">
+    ↑ Voltar ao Topo
+  </button>
+</div>
+ 
+    <h2>Notícias Rápidas (24H)</h2>
+       <img src=>
+    <h1></h1>
+     <img src=https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2024/06_10_sc63/cover_desk.jpg>
+    <p>🏁 Lamborghini confirma carro para as 24 Horas de Le Mans 2025
+    A Lamborghini revelou o SC63, um protótipo híbrido com motor V8 biturbo de 3,8 litros, projetado para competir nas 24 Horas de Le Mans 2025. O carro foi desenvolvido para atender às especificações da classe Hypercar e marcará a estreia da marca italiana na lendária corrida de resistência. </p>
+    <img src=https://www.vdm.ford.com/content/dam/brand_ford/en_us/brand/performance/gtd/desktop/Homepage-Billboard-Mustang_16x9.jpg/jcr:content/renditions/cq5dam.web.2160.2160.jpeg>
+    <p>⚡ Ford anuncia retorno oficial às corridas de resistência com novo protótipo híbrido
+    A Ford apresentou o Mustang GTD, um supercarro híbrido com motor V8 sobrealimentado de 5,2 litros, projetado para competir nas 24 Horas de Le Mans. O Mustang GTD combina desempenho de pista com usabilidade em estrada, destacando-se por sua aerodinâmica avançada e suspensão ativa.</p>
+    <img src=https://www.cba.org.br/upload/noticias/2025/2938/thumb/felipe-nasr-e-o-grande-campeao-das-24-horas-de-daytona-2025.png>
+    <p>🔥 Equipes já se preparam para a próxima edição das 24 Horas de Daytona
+    As equipes estão se preparando para a 64ª edição das 24 Horas de Daytona, programada para janeiro de 2026. A lista oficial de entradas inclui 61 carros de quatro categorias, com destaque para a estreia de novos modelos e equipes.</p>
+    
+    <h1>Portais de sites e links</h1>
+    
+ <a href=https://pt.wikipedia.org/wiki/F%C3%B3rmula_1 target="_blank">   <h2>F1-Enciclopédia </h2>   
+ </a>    
+      
+<a href=https://www.formula1.com/target="_blank">   
+<h2>FIA-F1_site</h2>   
+</a>
+        
+<a href=pt.wikipedia.org/wiki/24_Horas_de_Le_Mans/target="_blank">   
+<h2>24 Horas de Le Mans</h2>   
+</a>
+       
+<a href=https://www.24h-lemans.com/en/target="_blank">   
+<h2>24Lê Mans_Site</h2>   
+</a>
+    
+    <div id="posicoes" class="box">
+  <!-- conteúdo da seção -->
+  <button onclick="window.scrollTo({top:0, behavior:'smooth'});" 
+          style="margin-top:10px; background-color:#FF0000; color:white; border:none; padding:8px 12px; border-radius:5px; cursor:pointer;">
+    ↑ Voltar ao Topo
+  </button>
+</div>
+    
+    <div id="rodape">
+    <footer>
+      <p>&copy; Barros - O MESTRE DA FÓRMULA 1</p>
+    </footer>
+  </div>
+</body>
+</html>
